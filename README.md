@@ -54,12 +54,12 @@ Enter (1) to launch menu or any other key to exit
 
 When inside the menu, you can choose:
 
-(1) Capture a new series
-(2) Search for a series
-(3) Update series age restriction
-(4) Delete a series
-(5) Print series report - 2025
-(6) Exit Application
+(1) Capture a new series  
+(2) Search for a series  
+(3) Update series age restriction  
+(4) Delete a series  
+(5) Print series report - 2025  
+(6) Exit Application  
 
 
 ---
